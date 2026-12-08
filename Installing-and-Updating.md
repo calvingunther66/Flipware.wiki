@@ -18,12 +18,10 @@ The first release, flpw-001 (tag `v1.0.0`), has only the update `.tgz`, the `.zi
 - Optional: check the download. Put `SHA256SUMS` next to the files and run `sha256sum --check --ignore-missing SHA256SUMS` (on a Mac: `shasum -a 256 -c SHA256SUMS --ignore-missing`). The web installer does this for you.
 - Use a full **update package**, not a firmware-only flash, whenever you can. Several Flipware features ship parts on the SD card (see below), and an update package replaces them all at once.
 
-## Option 1: the web installer (coming soon)
-
-> **Not live yet.** The web installer is in [pull request #175](https://github.com/calvingunther66/flipware/pull/175). It goes live at https://flipware-fw.dev/update/ once that is merged and the website is deployed. Until then, use qFlipper or the SD card.
+## Option 1: the web installer
 
 1. On a computer, open https://flipware-fw.dev/update/ in Chrome, Edge or another Chromium browser. It needs Web Serial, which Safari and phone browsers don't have.
-2. Pick a release, or a `.tgz` on your computer.
+2. Pick a release, or a `.tgz` on your computer. If the release list doesn't load, download the update package `.tgz` from the [releases page](https://github.com/calvingunther66/flipware/releases/latest) and choose **A package on this computer**.
 3. Unlock the Flipper if it has a PIN, close qFlipper and any other tab using it, plug it in and press **Connect**.
 4. Press **Install**. The page downloads the release, checks it against `SHA256SUMS`, copies it to `SD/update`, checks every file on the Flipper, then restarts the Flipper into its updater.
 5. Leave the Flipper plugged in until it's back on its desktop.
