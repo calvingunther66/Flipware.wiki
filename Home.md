@@ -21,7 +21,7 @@ The full list, with how to use each one and where it came from, is on [[Features
 
 ## Status
 
-- The latest release is flpw-002, on the [releases page](https://github.com/calvingunther66/flipware/releases/latest). How to install it: [[Installing and Updating]]. A web installer is coming at https://flipware-fw.dev/update/ once [#175](https://github.com/calvingunther66/flipware/pull/175) is merged and deployed.
+- The latest release is flpw-002, on the [releases page](https://github.com/calvingunther66/flipware/releases/latest). How to install it: [[Installing and Updating]]. You can also install it straight from the browser at https://flipware-fw.dev/update/.
 - Many features are built and unit-tested but not yet checked on a device. [[Features]] marks each one.
 - The plan for the next year is in [ROADMAP.md](https://github.com/calvingunther66/flipware/blob/dev/ROADMAP.md), with one tracking issue per stage (label `roadmap`).
 
